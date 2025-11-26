@@ -1,1 +1,2 @@
 Merhaba Git - BİRLEŞTİRİLMİŞ versiyon
+Bu satır orijinal repodan geldi.
