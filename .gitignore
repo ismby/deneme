@@ -1,0 +1,5 @@
+# log dosyaları
+*.log
+
+# gecici klasör
+tmp/
